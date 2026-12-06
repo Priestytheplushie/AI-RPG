@@ -6,6 +6,7 @@ Run the game by cloning the repository and running
 
 ### Prerequsites 
 - Python 3.11+
+- Ollama (and 1 model pulled)
 
 ### Installation
 ```bash
